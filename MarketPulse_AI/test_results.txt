@@ -1,0 +1,12 @@
+test_count_missing_and_units (test_pipeline.TestPipeline.test_count_missing_and_units) ... ok
+test_demo_sentiment_validation (test_pipeline.TestPipeline.test_demo_sentiment_validation) ... ok
+test_forecasts_and_no_leakage (test_pipeline.TestPipeline.test_forecasts_and_no_leakage) ... ok
+test_future_post_exclusion (test_pipeline.TestPipeline.test_future_post_exclusion) ... ok
+test_source_and_timestamps (test_pipeline.TestPipeline.test_source_and_timestamps) ... ok
+test_timezone (test_pipeline.TestPipeline.test_timezone) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.333s
+
+OK
+Dashboard JavaScript smoke test passed: rankings, filters, details, sorting, evidence and metrics.

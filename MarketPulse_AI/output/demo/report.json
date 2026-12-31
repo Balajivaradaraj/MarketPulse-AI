@@ -1,0 +1,3672 @@
+{
+  "mode": "demo",
+  "asof": "2026-12-30T18:00:00+00:00",
+  "assets": [
+    {
+      "ticker": "0700.HK",
+      "session": "2026-12-30",
+      "cutoff": "2026-12-30T08:00:00+00:00",
+      "close": 112.75710709534184,
+      "predicted_close": 113.53519610699557,
+      "predicted_return": 0.006900576218187504,
+      "direction": "UP",
+      "model": "Sentiment + price",
+      "train_rows": 60,
+      "support": 105.73860933614196,
+      "resistance": 113.93604326883353,
+      "position": "No live position",
+      "covered": true,
+      "name": "Tencent",
+      "exchange": "HKEX",
+      "currency": "HKD",
+      "current_price": 112.75710709534184,
+      "social_sentiment": 0.030357142857142874,
+      "news_sentiment": 0.0,
+      "source_counts": {
+        "LIHKG": 28,
+        "Moomoo": 28,
+        "Exa News": 8
+      },
+      "source_scores": {
+        "LIHKG": 0.09107142857142857,
+        "Moomoo": -0.030357142857142815,
+        "Exa News": 0.0
+      },
+      "mentions": 56,
+      "news_count": 8,
+      "sources_covered": 2,
+      "sentiment_direction": "Neutral",
+      "price_history": [
+        {
+          "session": "2026-11-12",
+          "close": 111.37633950927408
+        },
+        {
+          "session": "2026-11-13",
+          "close": 111.60890892927387
+        },
+        {
+          "session": "2026-11-16",
+          "close": 111.32506164606812
+        },
+        {
+          "session": "2026-11-17",
+          "close": 109.94495151684444
+        },
+        {
+          "session": "2026-11-18",
+          "close": 110.4498577183907
+        },
+        {
+          "session": "2026-11-19",
+          "close": 111.30948763472426
+        },
+        {
+          "session": "2026-11-20",
+          "close": 109.99034632261461
+        },
+        {
+          "session": "2026-11-23",
+          "close": 111.12077925318515
+        },
+        {
+          "session": "2026-11-24",
+          "close": 110.67835815525822
+        },
+        {
+          "session": "2026-11-25",
+          "close": 111.77449749055559
+        },
+        {
+          "session": "2026-11-26",
+          "close": 110.03014547156218
+        },
+        {
+          "session": "2026-11-27",
+          "close": 109.17080984865409
+        },
+        {
+          "session": "2026-11-30",
+          "close": 109.26125489707448
+        },
+        {
+          "session": "2026-12-01",
+          "close": 108.9303799468676
+        },
+        {
+          "session": "2026-12-02",
+          "close": 108.74177735846004
+        },
+        {
+          "session": "2026-12-03",
+          "close": 108.77825250278575
+        },
+        {
+          "session": "2026-12-04",
+          "close": 106.99664619350114
+        },
+        {
+          "session": "2026-12-07",
+          "close": 107.16940577955727
+        },
+        {
+          "session": "2026-12-08",
+          "close": 108.19341891563907
+        },
+        {
+          "session": "2026-12-09",
+          "close": 109.12113481040305
+        },
+        {
+          "session": "2026-12-10",
+          "close": 111.06479125000656
+        },
+        {
+          "session": "2026-12-11",
+          "close": 108.56616701927322
+        },
+        {
+          "session": "2026-12-14",
+          "close": 109.96735585701197
+        },
+        {
+          "session": "2026-12-15",
+          "close": 111.8858824040747
+        },
+        {
+          "session": "2026-12-16",
+          "close": 112.14007918401931
+        },
+        {
+          "session": "2026-12-17",
+          "close": 112.25890749082782
+        },
+        {
+          "session": "2026-12-18",
+          "close": 111.69509526884076
+        },
+        {
+          "session": "2026-12-21",
+          "close": 110.28150097764684
+        },
+        {
+          "session": "2026-12-22",
+          "close": 110.5369137574919
+        },
+        {
+          "session": "2026-12-23",
+          "close": 110.16798314710339
+        },
+        {
+          "session": "2026-12-24",
+          "close": 109.81211873818737
+        },
+        {
+          "session": "2026-12-25",
+          "close": 112.85152098703679
+        },
+        {
+          "session": "2026-12-28",
+          "close": 111.32458890841419
+        },
+        {
+          "session": "2026-12-29",
+          "close": 110.9369733771413
+        },
+        {
+          "session": "2026-12-30",
+          "close": 112.75710709534184
+        }
+      ],
+      "sample_posts": [
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T07:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/219/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture Tencent 219-0-0",
+          "sentiment": 0.85,
+          "likes": 8.0,
+          "reposts": 3.0,
+          "views": 794.0,
+          "followers": 1185.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/219/0/1",
+          "text": "DEMO_POSITIVE synthetic fixture Tencent 219-0-1",
+          "sentiment": 0.85,
+          "likes": 23.0,
+          "reposts": 0.0,
+          "views": 929.0,
+          "followers": 1628.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:58:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/219/0/2",
+          "text": "DEMO_NEGATIVE synthetic fixture Tencent 219-0-2",
+          "sentiment": -0.85,
+          "likes": 38.0,
+          "reposts": 3.0,
+          "views": 6035.0,
+          "followers": 2761.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:57:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/219/0/3",
+          "text": "DEMO_NEGATIVE synthetic fixture Tencent 219-0-3",
+          "sentiment": -0.85,
+          "likes": 50.0,
+          "reposts": 3.0,
+          "views": 1448.0,
+          "followers": 2924.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:56:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/219/0/4",
+          "text": "DEMO_NEUTRAL synthetic fixture Tencent 219-0-4",
+          "sentiment": 0.0,
+          "likes": 12.0,
+          "reposts": 9.0,
+          "views": 3978.0,
+          "followers": 1122.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T06:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/219/1/0",
+          "text": "DEMO_POSITIVE synthetic fixture Tencent 219-1-0",
+          "sentiment": 0.85,
+          "likes": 9.0,
+          "reposts": 8.0,
+          "views": 1512.0,
+          "followers": 1387.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/219/1/1",
+          "text": "DEMO_POSITIVE synthetic fixture Tencent 219-1-1",
+          "sentiment": 0.85,
+          "likes": 34.0,
+          "reposts": 8.0,
+          "views": 7667.0,
+          "followers": 472.0
+        },
+        {
+          "source": "Exa News",
+          "published_at": "2026-12-30T05:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/219/2/0",
+          "text": "DEMO_POSITIVE synthetic fixture Tencent 219-2-0",
+          "sentiment": 0.85,
+          "likes": null,
+          "reposts": null,
+          "views": null,
+          "followers": null
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T07:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/218/0/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Tencent 218-0-0",
+          "sentiment": 0.0,
+          "likes": 36.0,
+          "reposts": 4.0,
+          "views": 5489.0,
+          "followers": 701.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/218/0/1",
+          "text": "DEMO_POSITIVE synthetic fixture Tencent 218-0-1",
+          "sentiment": 0.85,
+          "likes": 20.0,
+          "reposts": 7.0,
+          "views": 4242.0,
+          "followers": 786.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:58:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/218/0/2",
+          "text": "DEMO_POSITIVE synthetic fixture Tencent 218-0-2",
+          "sentiment": 0.85,
+          "likes": 26.0,
+          "reposts": 9.0,
+          "views": 3693.0,
+          "followers": 1810.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:57:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://0700.HK/218/0/3",
+          "text": "DEMO_POSITIVE synthetic fixture Tencent 218-0-3",
+          "sentiment": 0.85,
+          "likes": 59.0,
+          "reposts": 1.0,
+          "views": 3794.0,
+          "followers": 1296.0
+        }
+      ]
+    },
+    {
+      "ticker": "9988.HK",
+      "session": "2026-12-30",
+      "cutoff": "2026-12-30T08:00:00+00:00",
+      "close": 129.45430871726344,
+      "predicted_close": 130.47988897232597,
+      "predicted_return": 0.007922333873818266,
+      "direction": "UP",
+      "model": "Sentiment + price",
+      "train_rows": 60,
+      "support": 125.5323296728092,
+      "resistance": 134.42127133136233,
+      "position": "No live position",
+      "covered": true,
+      "name": "Alibaba",
+      "exchange": "HKEX",
+      "currency": "HKD",
+      "current_price": 129.45430871726344,
+      "social_sentiment": 6.938893903907228e-18,
+      "news_sentiment": 0.10625,
+      "source_counts": {
+        "LIHKG": 28,
+        "Moomoo": 28,
+        "Exa News": 8
+      },
+      "source_scores": {
+        "LIHKG": -0.03035714285714285,
+        "Moomoo": 0.030357142857142864,
+        "Exa News": 0.10625
+      },
+      "mentions": 56,
+      "news_count": 8,
+      "sources_covered": 2,
+      "sentiment_direction": "Neutral",
+      "price_history": [
+        {
+          "session": "2026-11-12",
+          "close": 122.18248011176414
+        },
+        {
+          "session": "2026-11-13",
+          "close": 122.41550476149419
+        },
+        {
+          "session": "2026-11-16",
+          "close": 123.69476078190641
+        },
+        {
+          "session": "2026-11-17",
+          "close": 124.42343955244276
+        },
+        {
+          "session": "2026-11-18",
+          "close": 124.51036733026476
+        },
+        {
+          "session": "2026-11-19",
+          "close": 124.34194932948628
+        },
+        {
+          "session": "2026-11-20",
+          "close": 124.87544540634335
+        },
+        {
+          "session": "2026-11-23",
+          "close": 125.54166809779758
+        },
+        {
+          "session": "2026-11-24",
+          "close": 125.28321516956613
+        },
+        {
+          "session": "2026-11-25",
+          "close": 128.81554416067553
+        },
+        {
+          "session": "2026-11-26",
+          "close": 129.98010954405854
+        },
+        {
+          "session": "2026-11-27",
+          "close": 128.64735054199494
+        },
+        {
+          "session": "2026-11-30",
+          "close": 128.00362276047994
+        },
+        {
+          "session": "2026-12-01",
+          "close": 129.4735735026221
+        },
+        {
+          "session": "2026-12-02",
+          "close": 130.22139663865676
+        },
+        {
+          "session": "2026-12-03",
+          "close": 129.85946519375352
+        },
+        {
+          "session": "2026-12-04",
+          "close": 131.19252522281818
+        },
+        {
+          "session": "2026-12-07",
+          "close": 129.3388718853224
+        },
+        {
+          "session": "2026-12-08",
+          "close": 129.75446748762107
+        },
+        {
+          "session": "2026-12-09",
+          "close": 129.22738517616992
+        },
+        {
+          "session": "2026-12-10",
+          "close": 129.63340625307518
+        },
+        {
+          "session": "2026-12-11",
+          "close": 130.48963328845204
+        },
+        {
+          "session": "2026-12-14",
+          "close": 130.06328024522045
+        },
+        {
+          "session": "2026-12-15",
+          "close": 132.4566373403832
+        },
+        {
+          "session": "2026-12-16",
+          "close": 133.22948403498373
+        },
+        {
+          "session": "2026-12-17",
+          "close": 129.31953011945888
+        },
+        {
+          "session": "2026-12-18",
+          "close": 128.56806839105698
+        },
+        {
+          "session": "2026-12-21",
+          "close": 129.90315902104885
+        },
+        {
+          "session": "2026-12-22",
+          "close": 128.85993303906142
+        },
+        {
+          "session": "2026-12-23",
+          "close": 126.6789598814505
+        },
+        {
+          "session": "2026-12-24",
+          "close": 127.60923179437195
+        },
+        {
+          "session": "2026-12-25",
+          "close": 127.67525453582846
+        },
+        {
+          "session": "2026-12-28",
+          "close": 129.4124761041896
+        },
+        {
+          "session": "2026-12-29",
+          "close": 130.1708250873238
+        },
+        {
+          "session": "2026-12-30",
+          "close": 129.45430871726344
+        }
+      ],
+      "sample_posts": [
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T07:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/219/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture Alibaba 219-0-0",
+          "sentiment": 0.85,
+          "likes": 38.0,
+          "reposts": 3.0,
+          "views": 599.0,
+          "followers": 1942.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/219/0/1",
+          "text": "DEMO_POSITIVE synthetic fixture Alibaba 219-0-1",
+          "sentiment": 0.85,
+          "likes": 54.0,
+          "reposts": 0.0,
+          "views": 4484.0,
+          "followers": 570.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T06:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/219/1/0",
+          "text": "DEMO_POSITIVE synthetic fixture Alibaba 219-1-0",
+          "sentiment": 0.85,
+          "likes": 43.0,
+          "reposts": 3.0,
+          "views": 2329.0,
+          "followers": 253.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/219/1/1",
+          "text": "DEMO_POSITIVE synthetic fixture Alibaba 219-1-1",
+          "sentiment": 0.85,
+          "likes": 3.0,
+          "reposts": 7.0,
+          "views": 6668.0,
+          "followers": 2754.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:58:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/219/1/2",
+          "text": "DEMO_POSITIVE synthetic fixture Alibaba 219-1-2",
+          "sentiment": 0.85,
+          "likes": 26.0,
+          "reposts": 5.0,
+          "views": 1765.0,
+          "followers": 1641.0
+        },
+        {
+          "source": "Exa News",
+          "published_at": "2026-12-30T05:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/219/2/0",
+          "text": "DEMO_POSITIVE synthetic fixture Alibaba 219-2-0",
+          "sentiment": 0.85,
+          "likes": null,
+          "reposts": null,
+          "views": null,
+          "followers": null
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T07:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/218/0/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Alibaba 218-0-0",
+          "sentiment": 0.0,
+          "likes": 2.0,
+          "reposts": 6.0,
+          "views": 6405.0,
+          "followers": 1552.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/218/0/1",
+          "text": "DEMO_NEUTRAL synthetic fixture Alibaba 218-0-1",
+          "sentiment": 0.0,
+          "likes": 3.0,
+          "reposts": 5.0,
+          "views": 936.0,
+          "followers": 1629.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:58:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/218/0/2",
+          "text": "DEMO_NEUTRAL synthetic fixture Alibaba 218-0-2",
+          "sentiment": 0.0,
+          "likes": 36.0,
+          "reposts": 0.0,
+          "views": 4906.0,
+          "followers": 2946.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:57:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/218/0/3",
+          "text": "DEMO_NEUTRAL synthetic fixture Alibaba 218-0-3",
+          "sentiment": 0.0,
+          "likes": 2.0,
+          "reposts": 0.0,
+          "views": 6527.0,
+          "followers": 1477.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:56:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/218/0/4",
+          "text": "DEMO_NEUTRAL synthetic fixture Alibaba 218-0-4",
+          "sentiment": 0.0,
+          "likes": 21.0,
+          "reposts": 8.0,
+          "views": 4058.0,
+          "followers": 290.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-29T06:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://9988.HK/218/1/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Alibaba 218-1-0",
+          "sentiment": 0.0,
+          "likes": 58.0,
+          "reposts": 0.0,
+          "views": 2767.0,
+          "followers": 1148.0
+        }
+      ]
+    },
+    {
+      "ticker": "1810.HK",
+      "session": "2026-12-30",
+      "cutoff": "2026-12-30T08:00:00+00:00",
+      "close": 124.87644068569622,
+      "predicted_close": 125.01443878364061,
+      "predicted_return": 0.0011050771241288343,
+      "direction": "UP",
+      "model": "Sentiment + price",
+      "train_rows": 60,
+      "support": 118.72741006473049,
+      "resistance": 128.71989138022485,
+      "position": "No live position",
+      "covered": true,
+      "name": "Xiaomi",
+      "exchange": "HKEX",
+      "currency": "HKD",
+      "current_price": 124.87644068569622,
+      "social_sentiment": 0.09107142857142857,
+      "news_sentiment": 0.10625,
+      "source_counts": {
+        "LIHKG": 28,
+        "Moomoo": 28,
+        "Exa News": 8
+      },
+      "source_scores": {
+        "LIHKG": 0.030357142857142857,
+        "Moomoo": 0.15178571428571427,
+        "Exa News": 0.10625
+      },
+      "mentions": 56,
+      "news_count": 8,
+      "sources_covered": 2,
+      "sentiment_direction": "Neutral",
+      "price_history": [
+        {
+          "session": "2026-11-12",
+          "close": 131.01589912934216
+        },
+        {
+          "session": "2026-11-13",
+          "close": 130.9898453047272
+        },
+        {
+          "session": "2026-11-16",
+          "close": 129.39295342245845
+        },
+        {
+          "session": "2026-11-17",
+          "close": 124.49840231950121
+        },
+        {
+          "session": "2026-11-18",
+          "close": 124.39833344719717
+        },
+        {
+          "session": "2026-11-19",
+          "close": 124.57130065357144
+        },
+        {
+          "session": "2026-11-20",
+          "close": 125.0860934694451
+        },
+        {
+          "session": "2026-11-23",
+          "close": 125.68851757141388
+        },
+        {
+          "session": "2026-11-24",
+          "close": 124.29166786765775
+        },
+        {
+          "session": "2026-11-25",
+          "close": 124.02446167166879
+        },
+        {
+          "session": "2026-11-26",
+          "close": 121.78915897477037
+        },
+        {
+          "session": "2026-11-27",
+          "close": 121.40195685477133
+        },
+        {
+          "session": "2026-11-30",
+          "close": 122.28293915899032
+        },
+        {
+          "session": "2026-12-01",
+          "close": 121.97280173097617
+        },
+        {
+          "session": "2026-12-02",
+          "close": 122.157490666231
+        },
+        {
+          "session": "2026-12-03",
+          "close": 120.8414946264615
+        },
+        {
+          "session": "2026-12-04",
+          "close": 122.11141768322096
+        },
+        {
+          "session": "2026-12-07",
+          "close": 123.42120590965582
+        },
+        {
+          "session": "2026-12-08",
+          "close": 123.75823363418834
+        },
+        {
+          "session": "2026-12-09",
+          "close": 121.40547653484779
+        },
+        {
+          "session": "2026-12-10",
+          "close": 121.31563669413595
+        },
+        {
+          "session": "2026-12-11",
+          "close": 120.13926294230171
+        },
+        {
+          "session": "2026-12-14",
+          "close": 121.44043325538624
+        },
+        {
+          "session": "2026-12-15",
+          "close": 121.68735020668608
+        },
+        {
+          "session": "2026-12-16",
+          "close": 122.25025457067021
+        },
+        {
+          "session": "2026-12-17",
+          "close": 120.78146560806134
+        },
+        {
+          "session": "2026-12-18",
+          "close": 120.39726343461108
+        },
+        {
+          "session": "2026-12-21",
+          "close": 121.70750465944413
+        },
+        {
+          "session": "2026-12-22",
+          "close": 121.42824998863806
+        },
+        {
+          "session": "2026-12-23",
+          "close": 122.09250487840153
+        },
+        {
+          "session": "2026-12-24",
+          "close": 125.74513358861209
+        },
+        {
+          "session": "2026-12-25",
+          "close": 127.38258561440261
+        },
+        {
+          "session": "2026-12-28",
+          "close": 124.49810921136735
+        },
+        {
+          "session": "2026-12-29",
+          "close": 125.23548701689751
+        },
+        {
+          "session": "2026-12-30",
+          "close": 124.87644068569622
+        }
+      ],
+      "sample_posts": [
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T07:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/219/0/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Xiaomi 219-0-0",
+          "sentiment": 0.0,
+          "likes": 48.0,
+          "reposts": 5.0,
+          "views": 2023.0,
+          "followers": 1502.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/219/0/1",
+          "text": "DEMO_NEUTRAL synthetic fixture Xiaomi 219-0-1",
+          "sentiment": 0.0,
+          "likes": 13.0,
+          "reposts": 0.0,
+          "views": 2305.0,
+          "followers": 2136.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:58:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/219/0/2",
+          "text": "DEMO_NEUTRAL synthetic fixture Xiaomi 219-0-2",
+          "sentiment": 0.0,
+          "likes": 35.0,
+          "reposts": 4.0,
+          "views": 149.0,
+          "followers": 2192.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T06:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/219/1/0",
+          "text": "DEMO_POSITIVE synthetic fixture Xiaomi 219-1-0",
+          "sentiment": 0.85,
+          "likes": 12.0,
+          "reposts": 7.0,
+          "views": 1036.0,
+          "followers": 2020.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/219/1/1",
+          "text": "DEMO_NEUTRAL synthetic fixture Xiaomi 219-1-1",
+          "sentiment": 0.0,
+          "likes": 18.0,
+          "reposts": 0.0,
+          "views": 1139.0,
+          "followers": 2592.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:58:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/219/1/2",
+          "text": "DEMO_NEGATIVE synthetic fixture Xiaomi 219-1-2",
+          "sentiment": -0.85,
+          "likes": 51.0,
+          "reposts": 9.0,
+          "views": 2153.0,
+          "followers": 2103.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:57:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/219/1/3",
+          "text": "DEMO_NEUTRAL synthetic fixture Xiaomi 219-1-3",
+          "sentiment": 0.0,
+          "likes": 38.0,
+          "reposts": 9.0,
+          "views": 997.0,
+          "followers": 2193.0
+        },
+        {
+          "source": "Exa News",
+          "published_at": "2026-12-30T05:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/219/2/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Xiaomi 219-2-0",
+          "sentiment": 0.0,
+          "likes": null,
+          "reposts": null,
+          "views": null,
+          "followers": null
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T07:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/218/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture Xiaomi 218-0-0",
+          "sentiment": 0.85,
+          "likes": 41.0,
+          "reposts": 3.0,
+          "views": 2113.0,
+          "followers": 1127.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/218/0/1",
+          "text": "DEMO_POSITIVE synthetic fixture Xiaomi 218-0-1",
+          "sentiment": 0.85,
+          "likes": 51.0,
+          "reposts": 5.0,
+          "views": 2706.0,
+          "followers": 1034.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-29T06:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/218/1/0",
+          "text": "DEMO_POSITIVE synthetic fixture Xiaomi 218-1-0",
+          "sentiment": 0.85,
+          "likes": 55.0,
+          "reposts": 9.0,
+          "views": 7750.0,
+          "followers": 432.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-29T05:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1810.HK/218/1/1",
+          "text": "DEMO_NEUTRAL synthetic fixture Xiaomi 218-1-1",
+          "sentiment": 0.0,
+          "likes": 16.0,
+          "reposts": 4.0,
+          "views": 5814.0,
+          "followers": 1528.0
+        }
+      ]
+    },
+    {
+      "ticker": "3690.HK",
+      "session": "2026-12-30",
+      "cutoff": "2026-12-30T08:00:00+00:00",
+      "close": 121.0838135393232,
+      "predicted_close": 121.83434432036874,
+      "predicted_return": 0.006198440230012926,
+      "direction": "UP",
+      "model": "Sentiment + price",
+      "train_rows": 60,
+      "support": 110.57467970418705,
+      "resistance": 122.01871361761015,
+      "position": "No live position",
+      "covered": true,
+      "name": "Meituan",
+      "exchange": "HKEX",
+      "currency": "HKD",
+      "current_price": 121.0838135393232,
+      "social_sentiment": -0.12142857142857146,
+      "news_sentiment": 0.0,
+      "source_counts": {
+        "LIHKG": 28,
+        "Moomoo": 28,
+        "Exa News": 8
+      },
+      "source_scores": {
+        "LIHKG": -0.21250000000000005,
+        "Moomoo": -0.03035714285714285,
+        "Exa News": 0.0
+      },
+      "mentions": 56,
+      "news_count": 8,
+      "sources_covered": 2,
+      "sentiment_direction": "Bearish",
+      "price_history": [
+        {
+          "session": "2026-11-12",
+          "close": 112.87434656979923
+        },
+        {
+          "session": "2026-11-13",
+          "close": 114.97659700121137
+        },
+        {
+          "session": "2026-11-16",
+          "close": 114.86744370033149
+        },
+        {
+          "session": "2026-11-17",
+          "close": 114.62844142732443
+        },
+        {
+          "session": "2026-11-18",
+          "close": 115.4011704888594
+        },
+        {
+          "session": "2026-11-19",
+          "close": 117.31725833918972
+        },
+        {
+          "session": "2026-11-20",
+          "close": 115.85974270985427
+        },
+        {
+          "session": "2026-11-23",
+          "close": 113.20750545434579
+        },
+        {
+          "session": "2026-11-24",
+          "close": 112.56957734950551
+        },
+        {
+          "session": "2026-11-25",
+          "close": 112.03892635757916
+        },
+        {
+          "session": "2026-11-26",
+          "close": 110.55040933081622
+        },
+        {
+          "session": "2026-11-27",
+          "close": 110.46116161306331
+        },
+        {
+          "session": "2026-11-30",
+          "close": 110.50123221904579
+        },
+        {
+          "session": "2026-12-01",
+          "close": 110.51649069699315
+        },
+        {
+          "session": "2026-12-02",
+          "close": 109.62591449399898
+        },
+        {
+          "session": "2026-12-03",
+          "close": 112.54271531290362
+        },
+        {
+          "session": "2026-12-04",
+          "close": 111.54912220585061
+        },
+        {
+          "session": "2026-12-07",
+          "close": 112.13622322341132
+        },
+        {
+          "session": "2026-12-08",
+          "close": 115.52300805890911
+        },
+        {
+          "session": "2026-12-09",
+          "close": 116.52107992319955
+        },
+        {
+          "session": "2026-12-10",
+          "close": 116.60093173390287
+        },
+        {
+          "session": "2026-12-11",
+          "close": 115.44313883535182
+        },
+        {
+          "session": "2026-12-14",
+          "close": 115.67533908542275
+        },
+        {
+          "session": "2026-12-15",
+          "close": 114.57433335015662
+        },
+        {
+          "session": "2026-12-16",
+          "close": 114.99142656686915
+        },
+        {
+          "session": "2026-12-17",
+          "close": 115.09530239450324
+        },
+        {
+          "session": "2026-12-18",
+          "close": 117.34803923925479
+        },
+        {
+          "session": "2026-12-21",
+          "close": 118.42950463391567
+        },
+        {
+          "session": "2026-12-22",
+          "close": 120.10156310332913
+        },
+        {
+          "session": "2026-12-23",
+          "close": 120.70745506398612
+        },
+        {
+          "session": "2026-12-24",
+          "close": 119.66241365875747
+        },
+        {
+          "session": "2026-12-25",
+          "close": 117.74879179076686
+        },
+        {
+          "session": "2026-12-28",
+          "close": 118.40285611779098
+        },
+        {
+          "session": "2026-12-29",
+          "close": 118.23890888067916
+        },
+        {
+          "session": "2026-12-30",
+          "close": 121.0838135393232
+        }
+      ],
+      "sample_posts": [
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T07:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/219/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture Meituan 219-0-0",
+          "sentiment": 0.85,
+          "likes": 9.0,
+          "reposts": 7.0,
+          "views": 1435.0,
+          "followers": 100.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/219/0/1",
+          "text": "DEMO_NEGATIVE synthetic fixture Meituan 219-0-1",
+          "sentiment": -0.85,
+          "likes": 56.0,
+          "reposts": 7.0,
+          "views": 2774.0,
+          "followers": 2132.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:58:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/219/0/2",
+          "text": "DEMO_POSITIVE synthetic fixture Meituan 219-0-2",
+          "sentiment": 0.85,
+          "likes": 49.0,
+          "reposts": 6.0,
+          "views": 2100.0,
+          "followers": 534.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:57:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/219/0/3",
+          "text": "DEMO_POSITIVE synthetic fixture Meituan 219-0-3",
+          "sentiment": 0.85,
+          "likes": 36.0,
+          "reposts": 0.0,
+          "views": 331.0,
+          "followers": 2123.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T06:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/219/1/0",
+          "text": "DEMO_POSITIVE synthetic fixture Meituan 219-1-0",
+          "sentiment": 0.85,
+          "likes": 54.0,
+          "reposts": 8.0,
+          "views": 3710.0,
+          "followers": 1781.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/219/1/1",
+          "text": "DEMO_POSITIVE synthetic fixture Meituan 219-1-1",
+          "sentiment": 0.85,
+          "likes": 34.0,
+          "reposts": 3.0,
+          "views": 7825.0,
+          "followers": 16.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:58:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/219/1/2",
+          "text": "DEMO_POSITIVE synthetic fixture Meituan 219-1-2",
+          "sentiment": 0.85,
+          "likes": 12.0,
+          "reposts": 8.0,
+          "views": 7812.0,
+          "followers": 2814.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:57:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/219/1/3",
+          "text": "DEMO_POSITIVE synthetic fixture Meituan 219-1-3",
+          "sentiment": 0.85,
+          "likes": 9.0,
+          "reposts": 3.0,
+          "views": 3990.0,
+          "followers": 224.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:56:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/219/1/4",
+          "text": "DEMO_POSITIVE synthetic fixture Meituan 219-1-4",
+          "sentiment": 0.85,
+          "likes": 51.0,
+          "reposts": 8.0,
+          "views": 1541.0,
+          "followers": 2534.0
+        },
+        {
+          "source": "Exa News",
+          "published_at": "2026-12-30T05:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/219/2/0",
+          "text": "DEMO_POSITIVE synthetic fixture Meituan 219-2-0",
+          "sentiment": 0.85,
+          "likes": null,
+          "reposts": null,
+          "views": null,
+          "followers": null
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T07:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/218/0/0",
+          "text": "DEMO_NEGATIVE synthetic fixture Meituan 218-0-0",
+          "sentiment": -0.85,
+          "likes": 23.0,
+          "reposts": 1.0,
+          "views": 3751.0,
+          "followers": 2930.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://3690.HK/218/0/1",
+          "text": "DEMO_NEGATIVE synthetic fixture Meituan 218-0-1",
+          "sentiment": -0.85,
+          "likes": 37.0,
+          "reposts": 4.0,
+          "views": 4920.0,
+          "followers": 2497.0
+        }
+      ]
+    },
+    {
+      "ticker": "1211.HK",
+      "session": "2026-12-30",
+      "cutoff": "2026-12-30T08:00:00+00:00",
+      "close": 151.26982490936305,
+      "predicted_close": 152.060901173753,
+      "predicted_return": 0.0052295708338654335,
+      "direction": "UP",
+      "model": "Sentiment + price",
+      "train_rows": 60,
+      "support": 145.02096224932063,
+      "resistance": 155.56695242318781,
+      "position": "No live position",
+      "covered": true,
+      "name": "BYD",
+      "exchange": "HKEX",
+      "currency": "HKD",
+      "current_price": 151.26982490936305,
+      "social_sentiment": 0.015178571428571428,
+      "news_sentiment": 0.0,
+      "source_counts": {
+        "LIHKG": 28,
+        "Moomoo": 28,
+        "Exa News": 8
+      },
+      "source_scores": {
+        "LIHKG": 0.06071428571428571,
+        "Moomoo": -0.03035714285714285,
+        "Exa News": 0.0
+      },
+      "mentions": 56,
+      "news_count": 8,
+      "sources_covered": 2,
+      "sentiment_direction": "Neutral",
+      "price_history": [
+        {
+          "session": "2026-11-12",
+          "close": 157.58134266484794
+        },
+        {
+          "session": "2026-11-13",
+          "close": 156.6576561398772
+        },
+        {
+          "session": "2026-11-16",
+          "close": 156.11982149594934
+        },
+        {
+          "session": "2026-11-17",
+          "close": 151.89812916615952
+        },
+        {
+          "session": "2026-11-18",
+          "close": 151.08037655154942
+        },
+        {
+          "session": "2026-11-19",
+          "close": 156.37356585551876
+        },
+        {
+          "session": "2026-11-20",
+          "close": 157.4193792429786
+        },
+        {
+          "session": "2026-11-23",
+          "close": 159.97971897897298
+        },
+        {
+          "session": "2026-11-24",
+          "close": 157.84365861009186
+        },
+        {
+          "session": "2026-11-25",
+          "close": 159.05159306363234
+        },
+        {
+          "session": "2026-11-26",
+          "close": 157.4914817629826
+        },
+        {
+          "session": "2026-11-27",
+          "close": 156.0046966081227
+        },
+        {
+          "session": "2026-11-30",
+          "close": 154.7017984877628
+        },
+        {
+          "session": "2026-12-01",
+          "close": 153.87604961419012
+        },
+        {
+          "session": "2026-12-02",
+          "close": 153.80969826579536
+        },
+        {
+          "session": "2026-12-03",
+          "close": 151.4198788042512
+        },
+        {
+          "session": "2026-12-04",
+          "close": 149.08969579522818
+        },
+        {
+          "session": "2026-12-07",
+          "close": 150.2052565814915
+        },
+        {
+          "session": "2026-12-08",
+          "close": 150.5651120801193
+        },
+        {
+          "session": "2026-12-09",
+          "close": 154.0660915144034
+        },
+        {
+          "session": "2026-12-10",
+          "close": 154.04574639233275
+        },
+        {
+          "session": "2026-12-11",
+          "close": 152.64407326405168
+        },
+        {
+          "session": "2026-12-14",
+          "close": 151.2690238698466
+        },
+        {
+          "session": "2026-12-15",
+          "close": 150.28109562530443
+        },
+        {
+          "session": "2026-12-16",
+          "close": 149.39558800532953
+        },
+        {
+          "session": "2026-12-17",
+          "close": 149.38470782668767
+        },
+        {
+          "session": "2026-12-18",
+          "close": 149.1216989908032
+        },
+        {
+          "session": "2026-12-21",
+          "close": 148.87644868495204
+        },
+        {
+          "session": "2026-12-22",
+          "close": 148.53769486037308
+        },
+        {
+          "session": "2026-12-23",
+          "close": 146.98637267734927
+        },
+        {
+          "session": "2026-12-24",
+          "close": 146.63955809617707
+        },
+        {
+          "session": "2026-12-25",
+          "close": 148.981275053401
+        },
+        {
+          "session": "2026-12-28",
+          "close": 150.34728192878646
+        },
+        {
+          "session": "2026-12-29",
+          "close": 149.79906062470596
+        },
+        {
+          "session": "2026-12-30",
+          "close": 151.26982490936305
+        }
+      ],
+      "sample_posts": [
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T07:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/219/0/0",
+          "text": "DEMO_NEUTRAL synthetic fixture BYD 219-0-0",
+          "sentiment": 0.0,
+          "likes": 38.0,
+          "reposts": 8.0,
+          "views": 3058.0,
+          "followers": 2553.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/219/0/1",
+          "text": "DEMO_NEUTRAL synthetic fixture BYD 219-0-1",
+          "sentiment": 0.0,
+          "likes": 31.0,
+          "reposts": 6.0,
+          "views": 1774.0,
+          "followers": 1002.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:58:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/219/0/2",
+          "text": "DEMO_NEGATIVE synthetic fixture BYD 219-0-2",
+          "sentiment": -0.85,
+          "likes": 2.0,
+          "reposts": 2.0,
+          "views": 7274.0,
+          "followers": 1233.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:57:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/219/0/3",
+          "text": "DEMO_NEUTRAL synthetic fixture BYD 219-0-3",
+          "sentiment": 0.0,
+          "likes": 51.0,
+          "reposts": 5.0,
+          "views": 5951.0,
+          "followers": 519.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-30T06:56:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/219/0/4",
+          "text": "DEMO_NEUTRAL synthetic fixture BYD 219-0-4",
+          "sentiment": 0.0,
+          "likes": 15.0,
+          "reposts": 8.0,
+          "views": 5375.0,
+          "followers": 262.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T06:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/219/1/0",
+          "text": "DEMO_NEUTRAL synthetic fixture BYD 219-1-0",
+          "sentiment": 0.0,
+          "likes": 16.0,
+          "reposts": 5.0,
+          "views": 5970.0,
+          "followers": 2800.0
+        },
+        {
+          "source": "Moomoo",
+          "published_at": "2026-12-30T05:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/219/1/1",
+          "text": "DEMO_NEUTRAL synthetic fixture BYD 219-1-1",
+          "sentiment": 0.0,
+          "likes": 6.0,
+          "reposts": 8.0,
+          "views": 6189.0,
+          "followers": 1685.0
+        },
+        {
+          "source": "Exa News",
+          "published_at": "2026-12-30T05:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/219/2/0",
+          "text": "DEMO_NEUTRAL synthetic fixture BYD 219-2-0",
+          "sentiment": 0.0,
+          "likes": null,
+          "reposts": null,
+          "views": null,
+          "followers": null
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T07:00:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/218/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture BYD 218-0-0",
+          "sentiment": 0.85,
+          "likes": 6.0,
+          "reposts": 3.0,
+          "views": 92.0,
+          "followers": 1724.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:59:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/218/0/1",
+          "text": "DEMO_POSITIVE synthetic fixture BYD 218-0-1",
+          "sentiment": 0.85,
+          "likes": 57.0,
+          "reposts": 0.0,
+          "views": 3008.0,
+          "followers": 2073.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:58:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/218/0/2",
+          "text": "DEMO_POSITIVE synthetic fixture BYD 218-0-2",
+          "sentiment": 0.85,
+          "likes": 3.0,
+          "reposts": 1.0,
+          "views": 6981.0,
+          "followers": 1487.0
+        },
+        {
+          "source": "LIHKG",
+          "published_at": "2026-12-29T06:57:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://1211.HK/218/0/3",
+          "text": "DEMO_POSITIVE synthetic fixture BYD 218-0-3",
+          "sentiment": 0.85,
+          "likes": 14.0,
+          "reposts": 5.0,
+          "views": 2224.0,
+          "followers": 1600.0
+        }
+      ]
+    },
+    {
+      "ticker": "005930.KS",
+      "session": "2026-12-30",
+      "cutoff": "2026-12-30T06:30:00+00:00",
+      "close": 35071.58837582569,
+      "predicted_close": 34976.281594803964,
+      "predicted_return": -0.002717492575483691,
+      "direction": "DOWN",
+      "model": "Sentiment + price",
+      "train_rows": 55,
+      "support": 32866.36925835481,
+      "resistance": 35569.99644670147,
+      "position": "No live position",
+      "covered": true,
+      "name": "Samsung Electronics",
+      "exchange": "KRX",
+      "currency": "KRW",
+      "current_price": 35071.58837582569,
+      "social_sentiment": 0.2276785714285714,
+      "news_sentiment": -0.10625,
+      "source_counts": {
+        "Naver Finance": 28,
+        "Blind": 28,
+        "Exa News": 8
+      },
+      "source_scores": {
+        "Naver Finance": 0.30357142857142855,
+        "Blind": 0.15178571428571427,
+        "Exa News": -0.10625
+      },
+      "mentions": 56,
+      "news_count": 8,
+      "sources_covered": 2,
+      "sentiment_direction": "Bullish",
+      "price_history": [
+        {
+          "session": "2026-11-12",
+          "close": 33249.45025393366
+        },
+        {
+          "session": "2026-11-13",
+          "close": 33454.24791847284
+        },
+        {
+          "session": "2026-11-16",
+          "close": 34029.78924503798
+        },
+        {
+          "session": "2026-11-17",
+          "close": 33452.07064508881
+        },
+        {
+          "session": "2026-11-18",
+          "close": 33108.03724488632
+        },
+        {
+          "session": "2026-11-19",
+          "close": 32914.49190620119
+        },
+        {
+          "session": "2026-11-20",
+          "close": 32612.060313908114
+        },
+        {
+          "session": "2026-11-23",
+          "close": 31833.981565239068
+        },
+        {
+          "session": "2026-11-24",
+          "close": 31738.70731652705
+        },
+        {
+          "session": "2026-11-25",
+          "close": 31427.101421215888
+        },
+        {
+          "session": "2026-11-26",
+          "close": 32111.237238515805
+        },
+        {
+          "session": "2026-11-27",
+          "close": 32092.09064671736
+        },
+        {
+          "session": "2026-11-30",
+          "close": 32216.417571893704
+        },
+        {
+          "session": "2026-12-01",
+          "close": 32662.971096312303
+        },
+        {
+          "session": "2026-12-02",
+          "close": 32600.416597554246
+        },
+        {
+          "session": "2026-12-03",
+          "close": 32961.304011671
+        },
+        {
+          "session": "2026-12-04",
+          "close": 33592.59595035168
+        },
+        {
+          "session": "2026-12-07",
+          "close": 34315.01142863797
+        },
+        {
+          "session": "2026-12-08",
+          "close": 34614.411587032446
+        },
+        {
+          "session": "2026-12-09",
+          "close": 34417.208267287264
+        },
+        {
+          "session": "2026-12-10",
+          "close": 34667.08788781682
+        },
+        {
+          "session": "2026-12-11",
+          "close": 34978.71033705767
+        },
+        {
+          "session": "2026-12-14",
+          "close": 35147.49991250183
+        },
+        {
+          "session": "2026-12-15",
+          "close": 35186.677558321004
+        },
+        {
+          "session": "2026-12-16",
+          "close": 35235.61385908618
+        },
+        {
+          "session": "2026-12-17",
+          "close": 34529.53022030952
+        },
+        {
+          "session": "2026-12-18",
+          "close": 34483.23370529301
+        },
+        {
+          "session": "2026-12-21",
+          "close": 34868.00995952495
+        },
+        {
+          "session": "2026-12-22",
+          "close": 34921.6560847166
+        },
+        {
+          "session": "2026-12-23",
+          "close": 34488.86780545931
+        },
+        {
+          "session": "2026-12-24",
+          "close": 33824.92558562033
+        },
+        {
+          "session": "2026-12-25",
+          "close": 33789.31337891502
+        },
+        {
+          "session": "2026-12-28",
+          "close": 34529.27324294543
+        },
+        {
+          "session": "2026-12-29",
+          "close": 34976.72614530402
+        },
+        {
+          "session": "2026-12-30",
+          "close": 35071.58837582569
+        }
+      ],
+      "sample_posts": [
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/219/0/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Samsung Electronics 219-0-0",
+          "sentiment": 0.0,
+          "likes": 54.0,
+          "reposts": 5.0,
+          "views": 1914.0,
+          "followers": 340.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/219/0/1",
+          "text": "DEMO_NEUTRAL synthetic fixture Samsung Electronics 219-0-1",
+          "sentiment": 0.0,
+          "likes": 14.0,
+          "reposts": 4.0,
+          "views": 4255.0,
+          "followers": 997.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/219/1/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Samsung Electronics 219-1-0",
+          "sentiment": 0.0,
+          "likes": 34.0,
+          "reposts": 7.0,
+          "views": 5066.0,
+          "followers": 347.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/219/1/1",
+          "text": "DEMO_NEUTRAL synthetic fixture Samsung Electronics 219-1-1",
+          "sentiment": 0.0,
+          "likes": 55.0,
+          "reposts": 8.0,
+          "views": 7957.0,
+          "followers": 2890.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:28:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/219/1/2",
+          "text": "DEMO_NEUTRAL synthetic fixture Samsung Electronics 219-1-2",
+          "sentiment": 0.0,
+          "likes": 28.0,
+          "reposts": 6.0,
+          "views": 5359.0,
+          "followers": 1919.0
+        },
+        {
+          "source": "Exa News",
+          "published_at": "2026-12-30T03:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/219/2/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Samsung Electronics 219-2-0",
+          "sentiment": 0.0,
+          "likes": null,
+          "reposts": null,
+          "views": null,
+          "followers": null
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/218/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture Samsung Electronics 218-0-0",
+          "sentiment": 0.85,
+          "likes": 57.0,
+          "reposts": 4.0,
+          "views": 4234.0,
+          "followers": 1404.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/218/0/1",
+          "text": "DEMO_POSITIVE synthetic fixture Samsung Electronics 218-0-1",
+          "sentiment": 0.85,
+          "likes": 45.0,
+          "reposts": 2.0,
+          "views": 845.0,
+          "followers": 1345.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:28:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/218/0/2",
+          "text": "DEMO_POSITIVE synthetic fixture Samsung Electronics 218-0-2",
+          "sentiment": 0.85,
+          "likes": 37.0,
+          "reposts": 9.0,
+          "views": 2160.0,
+          "followers": 2381.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:27:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/218/0/3",
+          "text": "DEMO_POSITIVE synthetic fixture Samsung Electronics 218-0-3",
+          "sentiment": 0.85,
+          "likes": 22.0,
+          "reposts": 1.0,
+          "views": 1819.0,
+          "followers": 1614.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:26:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/218/0/4",
+          "text": "DEMO_POSITIVE synthetic fixture Samsung Electronics 218-0-4",
+          "sentiment": 0.85,
+          "likes": 10.0,
+          "reposts": 5.0,
+          "views": 2571.0,
+          "followers": 2715.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-29T04:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005930.KS/218/1/0",
+          "text": "DEMO_POSITIVE synthetic fixture Samsung Electronics 218-1-0",
+          "sentiment": 0.85,
+          "likes": 45.0,
+          "reposts": 3.0,
+          "views": 3030.0,
+          "followers": 549.0
+        }
+      ]
+    },
+    {
+      "ticker": "000660.KS",
+      "session": "2026-12-30",
+      "cutoff": "2026-12-30T06:30:00+00:00",
+      "close": 52098.35355412267,
+      "predicted_close": 52161.38060155954,
+      "predicted_return": 0.0012097704272247861,
+      "direction": "UP",
+      "model": "Sentiment + price",
+      "train_rows": 55,
+      "support": 50721.87905983781,
+      "resistance": 53873.637329071455,
+      "position": "No live position",
+      "covered": true,
+      "name": "SK Hynix",
+      "exchange": "KRX",
+      "currency": "KRW",
+      "current_price": 52098.35355412267,
+      "social_sentiment": -0.13660714285714287,
+      "news_sentiment": -0.2125,
+      "source_counts": {
+        "Naver Finance": 28,
+        "Blind": 28,
+        "Exa News": 8
+      },
+      "source_scores": {
+        "Naver Finance": -0.09107142857142854,
+        "Blind": -0.1821428571428572,
+        "Exa News": -0.2125
+      },
+      "mentions": 56,
+      "news_count": 8,
+      "sources_covered": 2,
+      "sentiment_direction": "Bearish",
+      "price_history": [
+        {
+          "session": "2026-11-12",
+          "close": 55523.217656324035
+        },
+        {
+          "session": "2026-11-13",
+          "close": 56168.696669022975
+        },
+        {
+          "session": "2026-11-16",
+          "close": 55871.4264579447
+        },
+        {
+          "session": "2026-11-17",
+          "close": 55786.98723077895
+        },
+        {
+          "session": "2026-11-18",
+          "close": 54461.834440082945
+        },
+        {
+          "session": "2026-11-19",
+          "close": 54284.5673720754
+        },
+        {
+          "session": "2026-11-20",
+          "close": 54022.421460643134
+        },
+        {
+          "session": "2026-11-23",
+          "close": 53075.90003956741
+        },
+        {
+          "session": "2026-11-24",
+          "close": 52199.10600484946
+        },
+        {
+          "session": "2026-11-25",
+          "close": 52130.28251764225
+        },
+        {
+          "session": "2026-11-26",
+          "close": 51423.79948506051
+        },
+        {
+          "session": "2026-11-27",
+          "close": 50865.31839236532
+        },
+        {
+          "session": "2026-11-30",
+          "close": 51098.572571462406
+        },
+        {
+          "session": "2026-12-01",
+          "close": 51497.321450765725
+        },
+        {
+          "session": "2026-12-02",
+          "close": 52061.6736724043
+        },
+        {
+          "session": "2026-12-03",
+          "close": 51085.07416069907
+        },
+        {
+          "session": "2026-12-04",
+          "close": 51166.87503447734
+        },
+        {
+          "session": "2026-12-07",
+          "close": 52278.002413627066
+        },
+        {
+          "session": "2026-12-08",
+          "close": 52484.423990412055
+        },
+        {
+          "session": "2026-12-09",
+          "close": 52731.48782157453
+        },
+        {
+          "session": "2026-12-10",
+          "close": 53246.728812042405
+        },
+        {
+          "session": "2026-12-11",
+          "close": 52626.63200090474
+        },
+        {
+          "session": "2026-12-14",
+          "close": 52576.16961974873
+        },
+        {
+          "session": "2026-12-15",
+          "close": 53105.08562596592
+        },
+        {
+          "session": "2026-12-16",
+          "close": 52783.99433057817
+        },
+        {
+          "session": "2026-12-17",
+          "close": 51921.07738788283
+        },
+        {
+          "session": "2026-12-18",
+          "close": 52250.03269342713
+        },
+        {
+          "session": "2026-12-21",
+          "close": 52485.80028951938
+        },
+        {
+          "session": "2026-12-22",
+          "close": 52250.33505573886
+        },
+        {
+          "session": "2026-12-23",
+          "close": 51961.90501663627
+        },
+        {
+          "session": "2026-12-24",
+          "close": 51860.15193912232
+        },
+        {
+          "session": "2026-12-25",
+          "close": 52024.67679392346
+        },
+        {
+          "session": "2026-12-28",
+          "close": 52672.55684638183
+        },
+        {
+          "session": "2026-12-29",
+          "close": 52784.30816699032
+        },
+        {
+          "session": "2026-12-30",
+          "close": 52098.35355412267
+        }
+      ],
+      "sample_posts": [
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/219/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture SK Hynix 219-0-0",
+          "sentiment": 0.85,
+          "likes": 10.0,
+          "reposts": 0.0,
+          "views": 2648.0,
+          "followers": 473.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/219/0/1",
+          "text": "DEMO_POSITIVE synthetic fixture SK Hynix 219-0-1",
+          "sentiment": 0.85,
+          "likes": 58.0,
+          "reposts": 7.0,
+          "views": 7573.0,
+          "followers": 2708.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:28:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/219/0/2",
+          "text": "DEMO_POSITIVE synthetic fixture SK Hynix 219-0-2",
+          "sentiment": 0.85,
+          "likes": 50.0,
+          "reposts": 5.0,
+          "views": 343.0,
+          "followers": 1713.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/219/1/0",
+          "text": "DEMO_POSITIVE synthetic fixture SK Hynix 219-1-0",
+          "sentiment": 0.85,
+          "likes": 9.0,
+          "reposts": 8.0,
+          "views": 5499.0,
+          "followers": 2506.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/219/1/1",
+          "text": "DEMO_POSITIVE synthetic fixture SK Hynix 219-1-1",
+          "sentiment": 0.85,
+          "likes": 39.0,
+          "reposts": 5.0,
+          "views": 4014.0,
+          "followers": 2157.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:28:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/219/1/2",
+          "text": "DEMO_POSITIVE synthetic fixture SK Hynix 219-1-2",
+          "sentiment": 0.85,
+          "likes": 31.0,
+          "reposts": 0.0,
+          "views": 5426.0,
+          "followers": 1264.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:27:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/219/1/3",
+          "text": "DEMO_POSITIVE synthetic fixture SK Hynix 219-1-3",
+          "sentiment": 0.85,
+          "likes": 30.0,
+          "reposts": 9.0,
+          "views": 6334.0,
+          "followers": 2482.0
+        },
+        {
+          "source": "Exa News",
+          "published_at": "2026-12-30T03:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/219/2/0",
+          "text": "DEMO_POSITIVE synthetic fixture SK Hynix 219-2-0",
+          "sentiment": 0.85,
+          "likes": null,
+          "reposts": null,
+          "views": null,
+          "followers": null
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/218/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture SK Hynix 218-0-0",
+          "sentiment": 0.85,
+          "likes": 24.0,
+          "reposts": 9.0,
+          "views": 5109.0,
+          "followers": 2423.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/218/0/1",
+          "text": "DEMO_NEGATIVE synthetic fixture SK Hynix 218-0-1",
+          "sentiment": -0.85,
+          "likes": 42.0,
+          "reposts": 2.0,
+          "views": 4252.0,
+          "followers": 324.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-29T04:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/218/1/0",
+          "text": "DEMO_NEGATIVE synthetic fixture SK Hynix 218-1-0",
+          "sentiment": -0.85,
+          "likes": 21.0,
+          "reposts": 9.0,
+          "views": 6585.0,
+          "followers": 1286.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-29T04:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://000660.KS/218/1/1",
+          "text": "DEMO_NEGATIVE synthetic fixture SK Hynix 218-1-1",
+          "sentiment": -0.85,
+          "likes": 50.0,
+          "reposts": 0.0,
+          "views": 3202.0,
+          "followers": 1147.0
+        }
+      ]
+    },
+    {
+      "ticker": "005380.KS",
+      "session": "2026-12-30",
+      "cutoff": "2026-12-30T06:30:00+00:00",
+      "close": 68841.4676497062,
+      "predicted_close": 68493.97224462319,
+      "predicted_return": -0.005047762881105491,
+      "direction": "DOWN",
+      "model": "Sentiment + price",
+      "train_rows": 55,
+      "support": 67207.50451105197,
+      "resistance": 76081.69827920104,
+      "position": "No live position",
+      "covered": true,
+      "name": "Hyundai Motor",
+      "exchange": "KRX",
+      "currency": "KRW",
+      "current_price": 68841.4676497062,
+      "social_sentiment": -0.1973214285714286,
+      "news_sentiment": -0.2125,
+      "source_counts": {
+        "Naver Finance": 28,
+        "Blind": 28,
+        "Exa News": 8
+      },
+      "source_scores": {
+        "Naver Finance": -0.12142857142857143,
+        "Blind": -0.27321428571428574,
+        "Exa News": -0.2125
+      },
+      "mentions": 56,
+      "news_count": 8,
+      "sources_covered": 2,
+      "sentiment_direction": "Bearish",
+      "price_history": [
+        {
+          "session": "2026-11-12",
+          "close": 71063.15691441073
+        },
+        {
+          "session": "2026-11-13",
+          "close": 70420.73624016021
+        },
+        {
+          "session": "2026-11-16",
+          "close": 70452.94432646793
+        },
+        {
+          "session": "2026-11-17",
+          "close": 69562.341988117
+        },
+        {
+          "session": "2026-11-18",
+          "close": 69115.80794215038
+        },
+        {
+          "session": "2026-11-19",
+          "close": 69454.0849268348
+        },
+        {
+          "session": "2026-11-20",
+          "close": 70090.71094010134
+        },
+        {
+          "session": "2026-11-23",
+          "close": 71551.42617928992
+        },
+        {
+          "session": "2026-11-24",
+          "close": 71332.52575956221
+        },
+        {
+          "session": "2026-11-25",
+          "close": 72460.24984394031
+        },
+        {
+          "session": "2026-11-26",
+          "close": 74221.26573025135
+        },
+        {
+          "session": "2026-11-27",
+          "close": 75895.92346235545
+        },
+        {
+          "session": "2026-11-30",
+          "close": 75515.28515226526
+        },
+        {
+          "session": "2026-12-01",
+          "close": 76043.4493904948
+        },
+        {
+          "session": "2026-12-02",
+          "close": 75743.56813565764
+        },
+        {
+          "session": "2026-12-03",
+          "close": 75056.68442050253
+        },
+        {
+          "session": "2026-12-04",
+          "close": 75777.78112176886
+        },
+        {
+          "session": "2026-12-07",
+          "close": 74893.89076339627
+        },
+        {
+          "session": "2026-12-08",
+          "close": 73944.31468852071
+        },
+        {
+          "session": "2026-12-09",
+          "close": 71979.00698958871
+        },
+        {
+          "session": "2026-12-10",
+          "close": 71054.54934299285
+        },
+        {
+          "session": "2026-12-11",
+          "close": 68789.7743672371
+        },
+        {
+          "session": "2026-12-14",
+          "close": 68536.46279399215
+        },
+        {
+          "session": "2026-12-15",
+          "close": 68928.00801498766
+        },
+        {
+          "session": "2026-12-16",
+          "close": 68036.43944736189
+        },
+        {
+          "session": "2026-12-17",
+          "close": 67995.04235233768
+        },
+        {
+          "session": "2026-12-18",
+          "close": 67992.74005304732
+        },
+        {
+          "session": "2026-12-21",
+          "close": 69199.66447920115
+        },
+        {
+          "session": "2026-12-22",
+          "close": 68520.53212518113
+        },
+        {
+          "session": "2026-12-23",
+          "close": 68571.39246247205
+        },
+        {
+          "session": "2026-12-24",
+          "close": 68864.09585156909
+        },
+        {
+          "session": "2026-12-25",
+          "close": 68413.62622438546
+        },
+        {
+          "session": "2026-12-28",
+          "close": 68156.69539238204
+        },
+        {
+          "session": "2026-12-29",
+          "close": 68898.32790129862
+        },
+        {
+          "session": "2026-12-30",
+          "close": 68841.4676497062
+        }
+      ],
+      "sample_posts": [
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/219/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture Hyundai Motor 219-0-0",
+          "sentiment": 0.85,
+          "likes": 4.0,
+          "reposts": 0.0,
+          "views": 4775.0,
+          "followers": 1894.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/219/0/1",
+          "text": "DEMO_NEUTRAL synthetic fixture Hyundai Motor 219-0-1",
+          "sentiment": 0.0,
+          "likes": 5.0,
+          "reposts": 3.0,
+          "views": 2371.0,
+          "followers": 1817.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:28:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/219/0/2",
+          "text": "DEMO_NEUTRAL synthetic fixture Hyundai Motor 219-0-2",
+          "sentiment": 0.0,
+          "likes": 49.0,
+          "reposts": 7.0,
+          "views": 1641.0,
+          "followers": 2130.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:27:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/219/0/3",
+          "text": "DEMO_NEUTRAL synthetic fixture Hyundai Motor 219-0-3",
+          "sentiment": 0.0,
+          "likes": 8.0,
+          "reposts": 7.0,
+          "views": 3479.0,
+          "followers": 2379.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/219/1/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Hyundai Motor 219-1-0",
+          "sentiment": 0.0,
+          "likes": 48.0,
+          "reposts": 5.0,
+          "views": 7631.0,
+          "followers": 2551.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/219/1/1",
+          "text": "DEMO_NEUTRAL synthetic fixture Hyundai Motor 219-1-1",
+          "sentiment": 0.0,
+          "likes": 27.0,
+          "reposts": 9.0,
+          "views": 1523.0,
+          "followers": 989.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:28:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/219/1/2",
+          "text": "DEMO_NEUTRAL synthetic fixture Hyundai Motor 219-1-2",
+          "sentiment": 0.0,
+          "likes": 14.0,
+          "reposts": 4.0,
+          "views": 4374.0,
+          "followers": 2520.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:27:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/219/1/3",
+          "text": "DEMO_NEUTRAL synthetic fixture Hyundai Motor 219-1-3",
+          "sentiment": 0.0,
+          "likes": 46.0,
+          "reposts": 6.0,
+          "views": 825.0,
+          "followers": 1184.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:26:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/219/1/4",
+          "text": "DEMO_POSITIVE synthetic fixture Hyundai Motor 219-1-4",
+          "sentiment": 0.85,
+          "likes": 20.0,
+          "reposts": 9.0,
+          "views": 4348.0,
+          "followers": 2465.0
+        },
+        {
+          "source": "Exa News",
+          "published_at": "2026-12-30T03:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/219/2/0",
+          "text": "DEMO_POSITIVE synthetic fixture Hyundai Motor 219-2-0",
+          "sentiment": 0.85,
+          "likes": null,
+          "reposts": null,
+          "views": null,
+          "followers": null
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/218/0/0",
+          "text": "DEMO_NEGATIVE synthetic fixture Hyundai Motor 218-0-0",
+          "sentiment": -0.85,
+          "likes": 52.0,
+          "reposts": 1.0,
+          "views": 4444.0,
+          "followers": 1162.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://005380.KS/218/0/1",
+          "text": "DEMO_NEGATIVE synthetic fixture Hyundai Motor 218-0-1",
+          "sentiment": -0.85,
+          "likes": 50.0,
+          "reposts": 0.0,
+          "views": 7108.0,
+          "followers": 793.0
+        }
+      ]
+    },
+    {
+      "ticker": "035420.KS",
+      "session": "2026-12-30",
+      "cutoff": "2026-12-30T06:30:00+00:00",
+      "close": 77543.85770202722,
+      "predicted_close": 78334.53839623759,
+      "predicted_return": 0.01019656124471736,
+      "direction": "UP",
+      "model": "Sentiment + price",
+      "train_rows": 55,
+      "support": 75541.54612383909,
+      "resistance": 80563.30753596044,
+      "position": "No live position",
+      "covered": true,
+      "name": "NAVER",
+      "exchange": "KRX",
+      "currency": "KRW",
+      "current_price": 77543.85770202722,
+      "social_sentiment": 0.13660714285714284,
+      "news_sentiment": 0.2125,
+      "source_counts": {
+        "Naver Finance": 28,
+        "Blind": 28,
+        "Exa News": 8
+      },
+      "source_scores": {
+        "Naver Finance": 0.18214285714285713,
+        "Blind": 0.09107142857142857,
+        "Exa News": 0.2125
+      },
+      "mentions": 56,
+      "news_count": 8,
+      "sources_covered": 2,
+      "sentiment_direction": "Bullish",
+      "price_history": [
+        {
+          "session": "2026-11-12",
+          "close": 73775.84306490947
+        },
+        {
+          "session": "2026-11-13",
+          "close": 73826.01623188928
+        },
+        {
+          "session": "2026-11-16",
+          "close": 74699.35914960338
+        },
+        {
+          "session": "2026-11-17",
+          "close": 75390.07891870051
+        },
+        {
+          "session": "2026-11-18",
+          "close": 75650.27043876074
+        },
+        {
+          "session": "2026-11-19",
+          "close": 77861.2695568545
+        },
+        {
+          "session": "2026-11-20",
+          "close": 77520.4335965039
+        },
+        {
+          "session": "2026-11-23",
+          "close": 77304.37860085623
+        },
+        {
+          "session": "2026-11-24",
+          "close": 76914.12732973091
+        },
+        {
+          "session": "2026-11-25",
+          "close": 77493.44616975497
+        },
+        {
+          "session": "2026-11-26",
+          "close": 77836.86044753568
+        },
+        {
+          "session": "2026-11-27",
+          "close": 77838.56148889157
+        },
+        {
+          "session": "2026-11-30",
+          "close": 78372.8961598352
+        },
+        {
+          "session": "2026-12-01",
+          "close": 77028.94626089792
+        },
+        {
+          "session": "2026-12-02",
+          "close": 76072.70999875032
+        },
+        {
+          "session": "2026-12-03",
+          "close": 76909.25127437356
+        },
+        {
+          "session": "2026-12-04",
+          "close": 77669.75233587313
+        },
+        {
+          "session": "2026-12-07",
+          "close": 77579.39121680098
+        },
+        {
+          "session": "2026-12-08",
+          "close": 76353.22750715511
+        },
+        {
+          "session": "2026-12-09",
+          "close": 76939.27424974964
+        },
+        {
+          "session": "2026-12-10",
+          "close": 77342.28394988642
+        },
+        {
+          "session": "2026-12-11",
+          "close": 78453.59737348289
+        },
+        {
+          "session": "2026-12-14",
+          "close": 78068.17522021178
+        },
+        {
+          "session": "2026-12-15",
+          "close": 77955.85179744287
+        },
+        {
+          "session": "2026-12-16",
+          "close": 77594.43331665632
+        },
+        {
+          "session": "2026-12-17",
+          "close": 79378.05889232106
+        },
+        {
+          "session": "2026-12-18",
+          "close": 79535.98324732193
+        },
+        {
+          "session": "2026-12-21",
+          "close": 78668.63951614099
+        },
+        {
+          "session": "2026-12-22",
+          "close": 79952.89270145861
+        },
+        {
+          "session": "2026-12-23",
+          "close": 78697.80846037506
+        },
+        {
+          "session": "2026-12-24",
+          "close": 76706.53175677928
+        },
+        {
+          "session": "2026-12-25",
+          "close": 77195.86134861103
+        },
+        {
+          "session": "2026-12-28",
+          "close": 77239.35833397867
+        },
+        {
+          "session": "2026-12-29",
+          "close": 75784.53796652905
+        },
+        {
+          "session": "2026-12-30",
+          "close": 77543.85770202722
+        }
+      ],
+      "sample_posts": [
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/219/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture NAVER 219-0-0",
+          "sentiment": 0.85,
+          "likes": 44.0,
+          "reposts": 0.0,
+          "views": 1814.0,
+          "followers": 1219.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/219/0/1",
+          "text": "DEMO_POSITIVE synthetic fixture NAVER 219-0-1",
+          "sentiment": 0.85,
+          "likes": 45.0,
+          "reposts": 2.0,
+          "views": 268.0,
+          "followers": 2449.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:28:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/219/0/2",
+          "text": "DEMO_NEUTRAL synthetic fixture NAVER 219-0-2",
+          "sentiment": 0.0,
+          "likes": 2.0,
+          "reposts": 2.0,
+          "views": 4648.0,
+          "followers": 2511.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:27:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/219/0/3",
+          "text": "DEMO_POSITIVE synthetic fixture NAVER 219-0-3",
+          "sentiment": 0.85,
+          "likes": 50.0,
+          "reposts": 7.0,
+          "views": 2636.0,
+          "followers": 2558.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:26:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/219/0/4",
+          "text": "DEMO_POSITIVE synthetic fixture NAVER 219-0-4",
+          "sentiment": 0.85,
+          "likes": 33.0,
+          "reposts": 5.0,
+          "views": 6979.0,
+          "followers": 2453.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/219/1/0",
+          "text": "DEMO_POSITIVE synthetic fixture NAVER 219-1-0",
+          "sentiment": 0.85,
+          "likes": 47.0,
+          "reposts": 5.0,
+          "views": 2168.0,
+          "followers": 1638.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/219/1/1",
+          "text": "DEMO_POSITIVE synthetic fixture NAVER 219-1-1",
+          "sentiment": 0.85,
+          "likes": 21.0,
+          "reposts": 8.0,
+          "views": 6629.0,
+          "followers": 1309.0
+        },
+        {
+          "source": "Exa News",
+          "published_at": "2026-12-30T03:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/219/2/0",
+          "text": "DEMO_POSITIVE synthetic fixture NAVER 219-2-0",
+          "sentiment": 0.85,
+          "likes": null,
+          "reposts": null,
+          "views": null,
+          "followers": null
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/218/0/0",
+          "text": "DEMO_POSITIVE synthetic fixture NAVER 218-0-0",
+          "sentiment": 0.85,
+          "likes": 49.0,
+          "reposts": 1.0,
+          "views": 2074.0,
+          "followers": 50.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/218/0/1",
+          "text": "DEMO_NEGATIVE synthetic fixture NAVER 218-0-1",
+          "sentiment": -0.85,
+          "likes": 24.0,
+          "reposts": 4.0,
+          "views": 5632.0,
+          "followers": 2503.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:28:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/218/0/2",
+          "text": "DEMO_POSITIVE synthetic fixture NAVER 218-0-2",
+          "sentiment": 0.85,
+          "likes": 49.0,
+          "reposts": 2.0,
+          "views": 7501.0,
+          "followers": 165.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:27:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035420.KS/218/0/3",
+          "text": "DEMO_POSITIVE synthetic fixture NAVER 218-0-3",
+          "sentiment": 0.85,
+          "likes": 43.0,
+          "reposts": 0.0,
+          "views": 951.0,
+          "followers": 1170.0
+        }
+      ]
+    },
+    {
+      "ticker": "035720.KS",
+      "session": "2026-12-30",
+      "cutoff": "2026-12-30T06:30:00+00:00",
+      "close": 86127.49567610375,
+      "predicted_close": 86220.63556019295,
+      "predicted_return": 0.0010814186962950847,
+      "direction": "UP",
+      "model": "Sentiment + price",
+      "train_rows": 55,
+      "support": 85470.42077573393,
+      "resistance": 101483.12277348975,
+      "position": "No live position",
+      "covered": true,
+      "name": "Kakao",
+      "exchange": "KRX",
+      "currency": "KRW",
+      "current_price": 86127.49567610375,
+      "social_sentiment": -0.31875,
+      "news_sentiment": -0.21249999999999997,
+      "source_counts": {
+        "Naver Finance": 28,
+        "Blind": 28,
+        "Exa News": 8
+      },
+      "source_scores": {
+        "Naver Finance": -0.30357142857142855,
+        "Blind": -0.3339285714285714,
+        "Exa News": -0.21249999999999997
+      },
+      "mentions": 56,
+      "news_count": 8,
+      "sources_covered": 2,
+      "sentiment_direction": "Bearish",
+      "price_history": [
+        {
+          "session": "2026-11-12",
+          "close": 102193.78093634221
+        },
+        {
+          "session": "2026-11-13",
+          "close": 103763.24629623877
+        },
+        {
+          "session": "2026-11-16",
+          "close": 106120.99914408736
+        },
+        {
+          "session": "2026-11-17",
+          "close": 105447.31534517616
+        },
+        {
+          "session": "2026-11-18",
+          "close": 104556.32380391704
+        },
+        {
+          "session": "2026-11-19",
+          "close": 105501.23983728052
+        },
+        {
+          "session": "2026-11-20",
+          "close": 106088.54245323369
+        },
+        {
+          "session": "2026-11-23",
+          "close": 103885.38218516012
+        },
+        {
+          "session": "2026-11-24",
+          "close": 103621.69005517491
+        },
+        {
+          "session": "2026-11-25",
+          "close": 102378.9796947076
+        },
+        {
+          "session": "2026-11-26",
+          "close": 103589.08339622625
+        },
+        {
+          "session": "2026-11-27",
+          "close": 103920.31518553538
+        },
+        {
+          "session": "2026-11-30",
+          "close": 104101.1950597484
+        },
+        {
+          "session": "2026-12-01",
+          "close": 103799.3571090448
+        },
+        {
+          "session": "2026-12-02",
+          "close": 102195.69265842336
+        },
+        {
+          "session": "2026-12-03",
+          "close": 100512.66479700954
+        },
+        {
+          "session": "2026-12-04",
+          "close": 98087.90375917134
+        },
+        {
+          "session": "2026-12-07",
+          "close": 97989.53334588955
+        },
+        {
+          "session": "2026-12-08",
+          "close": 97464.85102550949
+        },
+        {
+          "session": "2026-12-09",
+          "close": 96592.27739910696
+        },
+        {
+          "session": "2026-12-10",
+          "close": 95515.15230400294
+        },
+        {
+          "session": "2026-12-11",
+          "close": 93511.26913094122
+        },
+        {
+          "session": "2026-12-14",
+          "close": 93377.95395590088
+        },
+        {
+          "session": "2026-12-15",
+          "close": 91914.34924228504
+        },
+        {
+          "session": "2026-12-16",
+          "close": 92614.29684885999
+        },
+        {
+          "session": "2026-12-17",
+          "close": 92182.34141469163
+        },
+        {
+          "session": "2026-12-18",
+          "close": 93162.21378645879
+        },
+        {
+          "session": "2026-12-21",
+          "close": 91844.95464337312
+        },
+        {
+          "session": "2026-12-22",
+          "close": 90883.97904938716
+        },
+        {
+          "session": "2026-12-23",
+          "close": 89672.69917492635
+        },
+        {
+          "session": "2026-12-24",
+          "close": 90235.72987286194
+        },
+        {
+          "session": "2026-12-25",
+          "close": 89967.89713750908
+        },
+        {
+          "session": "2026-12-28",
+          "close": 88685.56234509716
+        },
+        {
+          "session": "2026-12-29",
+          "close": 87394.95326486824
+        },
+        {
+          "session": "2026-12-30",
+          "close": 86127.49567610375
+        }
+      ],
+      "sample_posts": [
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/219/0/0",
+          "text": "DEMO_NEGATIVE synthetic fixture Kakao 219-0-0",
+          "sentiment": -0.85,
+          "likes": 26.0,
+          "reposts": 3.0,
+          "views": 995.0,
+          "followers": 2349.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-30T05:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/219/0/1",
+          "text": "DEMO_NEGATIVE synthetic fixture Kakao 219-0-1",
+          "sentiment": -0.85,
+          "likes": 56.0,
+          "reposts": 3.0,
+          "views": 2536.0,
+          "followers": 271.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/219/1/0",
+          "text": "DEMO_NEGATIVE synthetic fixture Kakao 219-1-0",
+          "sentiment": -0.85,
+          "likes": 14.0,
+          "reposts": 1.0,
+          "views": 5005.0,
+          "followers": 1715.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/219/1/1",
+          "text": "DEMO_NEGATIVE synthetic fixture Kakao 219-1-1",
+          "sentiment": -0.85,
+          "likes": 46.0,
+          "reposts": 8.0,
+          "views": 3703.0,
+          "followers": 271.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-30T04:28:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/219/1/2",
+          "text": "DEMO_NEGATIVE synthetic fixture Kakao 219-1-2",
+          "sentiment": -0.85,
+          "likes": 28.0,
+          "reposts": 8.0,
+          "views": 767.0,
+          "followers": 1372.0
+        },
+        {
+          "source": "Exa News",
+          "published_at": "2026-12-30T03:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/219/2/0",
+          "text": "DEMO_NEGATIVE synthetic fixture Kakao 219-2-0",
+          "sentiment": -0.85,
+          "likes": null,
+          "reposts": null,
+          "views": null,
+          "followers": null
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/218/0/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Kakao 218-0-0",
+          "sentiment": 0.0,
+          "likes": 57.0,
+          "reposts": 7.0,
+          "views": 726.0,
+          "followers": 2057.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:29:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/218/0/1",
+          "text": "DEMO_NEUTRAL synthetic fixture Kakao 218-0-1",
+          "sentiment": 0.0,
+          "likes": 14.0,
+          "reposts": 3.0,
+          "views": 4471.0,
+          "followers": 2955.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:28:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/218/0/2",
+          "text": "DEMO_NEUTRAL synthetic fixture Kakao 218-0-2",
+          "sentiment": 0.0,
+          "likes": 57.0,
+          "reposts": 4.0,
+          "views": 2415.0,
+          "followers": 2754.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:27:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/218/0/3",
+          "text": "DEMO_NEUTRAL synthetic fixture Kakao 218-0-3",
+          "sentiment": 0.0,
+          "likes": 43.0,
+          "reposts": 7.0,
+          "views": 2702.0,
+          "followers": 412.0
+        },
+        {
+          "source": "Naver Finance",
+          "published_at": "2026-12-29T05:26:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/218/0/4",
+          "text": "DEMO_NEUTRAL synthetic fixture Kakao 218-0-4",
+          "sentiment": 0.0,
+          "likes": 51.0,
+          "reposts": 5.0,
+          "views": 4100.0,
+          "followers": 829.0
+        },
+        {
+          "source": "Blind",
+          "published_at": "2026-12-29T04:30:00+00:00",
+          "timestamp_precision": "synthetic",
+          "url": "demo://035720.KS/218/1/0",
+          "text": "DEMO_NEUTRAL synthetic fixture Kakao 218-1-0",
+          "sentiment": 0.0,
+          "likes": 50.0,
+          "reposts": 9.0,
+          "views": 1847.0,
+          "followers": 786.0
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "price_only": {
+      "observations": 400,
+      "test_sessions": 40,
+      "return_mae_pct": 0.9450809344255734,
+      "return_rmse_pct": 1.1943973078427619,
+      "direction_accuracy_pct": 47.75
+    },
+    "price_naive": {
+      "observations": 400,
+      "test_sessions": 40,
+      "return_mae_pct": 0.9358213534559141,
+      "return_rmse_pct": 1.1869737204923543,
+      "direction_accuracy_pct": 0.0
+    },
+    "sentiment_model": {
+      "observations": 30,
+      "test_sessions": 3,
+      "return_mae_pct": 1.124487832934238,
+      "return_rmse_pct": 1.3875065011860266,
+      "direction_accuracy_pct": 56.666666666666664
+    },
+    "matched_price_only": {
+      "observations": 30,
+      "test_sessions": 3,
+      "return_mae_pct": 1.1554278131725326,
+      "return_rmse_pct": 1.383453300252974,
+      "direction_accuracy_pct": 46.666666666666664
+    },
+    "matched_naive": {
+      "observations": 30,
+      "test_sessions": 3,
+      "return_mae_pct": 1.0332741952230111,
+      "return_rmse_pct": 1.2531896283211619,
+      "direction_accuracy_pct": 0.0
+    }
+  },
+  "audit": [
+    {
+      "stage": "demo",
+      "status": "synthetic fixtures; no services called"
+    }
+  ],
+  "backtest": [
+    {
+      "ticker": "000660.KS",
+      "date": "2026-12-25",
+      "cutoff": "2026-12-25T06:30:00+00:00",
+      "target_cutoff": "2026-12-28T06:30:00+00:00",
+      "close": 52024.67679392346,
+      "target": 0.012453322007644596,
+      "target_close": 52672.55684638183,
+      "predicted_return": -0.008252224655391029,
+      "predicted_close": 51595.3574733959,
+      "train_rows": 20,
+      "latest_training_target": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "ticker": "005380.KS",
+      "date": "2026-12-25",
+      "cutoff": "2026-12-25T06:30:00+00:00",
+      "target_cutoff": "2026-12-28T06:30:00+00:00",
+      "close": 68413.62622438546,
+      "target": -0.003755550555977316,
+      "target_close": 68156.69539238204,
+      "predicted_return": -0.00999398781243984,
+      "predicted_close": 67729.90127769414,
+      "train_rows": 20,
+      "latest_training_target": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "ticker": "005930.KS",
+      "date": "2026-12-25",
+      "cutoff": "2026-12-25T06:30:00+00:00",
+      "target_cutoff": "2026-12-28T06:30:00+00:00",
+      "close": 33789.31337891502,
+      "target": 0.021899227596976045,
+      "target_close": 34529.27324294543,
+      "predicted_return": -0.005829764515999258,
+      "predicted_close": 33592.329638758645,
+      "train_rows": 20,
+      "latest_training_target": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "ticker": "035420.KS",
+      "date": "2026-12-25",
+      "cutoff": "2026-12-25T06:30:00+00:00",
+      "target_cutoff": "2026-12-28T06:30:00+00:00",
+      "close": 77195.86134861103,
+      "target": 0.0005634626598856052,
+      "target_close": 77239.35833397867,
+      "predicted_return": 0.003200257805804971,
+      "predicted_close": 77442.90800646775,
+      "train_rows": 20,
+      "latest_training_target": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "ticker": "035720.KS",
+      "date": "2026-12-25",
+      "cutoff": "2026-12-25T06:30:00+00:00",
+      "target_cutoff": "2026-12-28T06:30:00+00:00",
+      "close": 89967.89713750908,
+      "target": -0.0142532484720852,
+      "target_close": 88685.56234509716,
+      "predicted_return": -0.0017367279223985859,
+      "predicted_close": 89811.64737843089,
+      "train_rows": 20,
+      "latest_training_target": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "ticker": "0700.HK",
+      "date": "2026-12-25",
+      "cutoff": "2026-12-25T08:00:00+00:00",
+      "target_cutoff": "2026-12-28T08:00:00+00:00",
+      "close": 112.85152098703679,
+      "target": -0.013530451918304265,
+      "target_close": 111.32458890841419,
+      "predicted_return": 0.0052550916496029165,
+      "predicted_close": 113.44456607262077,
+      "train_rows": 20,
+      "latest_training_target": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "ticker": "1211.HK",
+      "date": "2026-12-25",
+      "cutoff": "2026-12-25T08:00:00+00:00",
+      "target_cutoff": "2026-12-28T08:00:00+00:00",
+      "close": 148.981275053401,
+      "target": 0.009168983651776541,
+      "target_close": 150.34728192878646,
+      "predicted_return": 0.017771968193581743,
+      "predicted_close": 151.6289655350893,
+      "train_rows": 20,
+      "latest_training_target": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "ticker": "1810.HK",
+      "date": "2026-12-25",
+      "cutoff": "2026-12-25T08:00:00+00:00",
+      "target_cutoff": "2026-12-28T08:00:00+00:00",
+      "close": 127.38258561440261,
+      "target": -0.022644197314119596,
+      "target_close": 124.49810921136735,
+      "predicted_return": -0.012460375872841559,
+      "predicted_close": 125.79535071799275,
+      "train_rows": 20,
+      "latest_training_target": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "ticker": "3690.HK",
+      "date": "2026-12-25",
+      "cutoff": "2026-12-25T08:00:00+00:00",
+      "target_cutoff": "2026-12-28T08:00:00+00:00",
+      "close": 117.74879179076686,
+      "target": 0.005554743425192354,
+      "target_close": 118.40285611779098,
+      "predicted_return": -0.012347981288622753,
+      "predicted_close": 116.29483191297653,
+      "train_rows": 20,
+      "latest_training_target": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "ticker": "9988.HK",
+      "date": "2026-12-25",
+      "cutoff": "2026-12-25T08:00:00+00:00",
+      "target_cutoff": "2026-12-28T08:00:00+00:00",
+      "close": 127.67525453582846,
+      "target": 0.013606564362663054,
+      "target_close": 129.4124761041896,
+      "predicted_return": 0.005854889740252519,
+      "predicted_close": 128.42277907369441,
+      "train_rows": 20,
+      "latest_training_target": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "ticker": "000660.KS",
+      "date": "2026-12-28",
+      "cutoff": "2026-12-28T06:30:00+00:00",
+      "target_cutoff": "2026-12-29T06:30:00+00:00",
+      "close": 52672.55684638183,
+      "target": 0.002121623237968384,
+      "target_close": 52784.30816699032,
+      "predicted_return": -0.0016575403423177038,
+      "predicted_close": 52585.24995847593,
+      "train_rows": 30,
+      "latest_training_target": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "ticker": "005380.KS",
+      "date": "2026-12-28",
+      "cutoff": "2026-12-28T06:30:00+00:00",
+      "target_cutoff": "2026-12-29T06:30:00+00:00",
+      "close": 68156.69539238204,
+      "target": 0.0108812861986185,
+      "target_close": 68898.32790129862,
+      "predicted_return": -0.007827590954250532,
+      "predicted_close": 67623.19266005702,
+      "train_rows": 30,
+      "latest_training_target": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "ticker": "005930.KS",
+      "date": "2026-12-28",
+      "cutoff": "2026-12-28T06:30:00+00:00",
+      "target_cutoff": "2026-12-29T06:30:00+00:00",
+      "close": 34529.27324294543,
+      "target": 0.012958653928518471,
+      "target_close": 34976.72614530402,
+      "predicted_return": -0.004362280829595361,
+      "predicted_close": 34378.64685621787,
+      "train_rows": 30,
+      "latest_training_target": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "ticker": "035420.KS",
+      "date": "2026-12-28",
+      "cutoff": "2026-12-28T06:30:00+00:00",
+      "target_cutoff": "2026-12-29T06:30:00+00:00",
+      "close": 77239.35833397867,
+      "target": -0.018835220784189532,
+      "target_close": 75784.53796652905,
+      "predicted_return": -0.01142954516013291,
+      "predicted_close": 76356.54759976077,
+      "train_rows": 30,
+      "latest_training_target": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "ticker": "035720.KS",
+      "date": "2026-12-28",
+      "cutoff": "2026-12-28T06:30:00+00:00",
+      "target_cutoff": "2026-12-29T06:30:00+00:00",
+      "close": 88685.56234509716,
+      "target": -0.014552640205480638,
+      "target_close": 87394.95326486824,
+      "predicted_return": -0.011280456920059537,
+      "predicted_close": 87685.14867963204,
+      "train_rows": 30,
+      "latest_training_target": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "ticker": "0700.HK",
+      "date": "2026-12-28",
+      "cutoff": "2026-12-28T08:00:00+00:00",
+      "target_cutoff": "2026-12-29T08:00:00+00:00",
+      "close": 111.32458890841419,
+      "target": -0.0034818501022426673,
+      "target_close": 110.9369733771413,
+      "predicted_return": -0.0072815449384897556,
+      "predicted_close": 110.51397391151868,
+      "train_rows": 30,
+      "latest_training_target": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "ticker": "1211.HK",
+      "date": "2026-12-28",
+      "cutoff": "2026-12-28T08:00:00+00:00",
+      "target_cutoff": "2026-12-29T08:00:00+00:00",
+      "close": 150.34728192878646,
+      "target": -0.003646366579079019,
+      "target_close": 149.79906062470596,
+      "predicted_return": -0.004624884602914562,
+      "predicted_close": 149.65194309950397,
+      "train_rows": 30,
+      "latest_training_target": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "ticker": "1810.HK",
+      "date": "2026-12-28",
+      "cutoff": "2026-12-28T08:00:00+00:00",
+      "target_cutoff": "2026-12-29T08:00:00+00:00",
+      "close": 124.49810921136735,
+      "target": 0.005922803247383257,
+      "target_close": 125.23548701689751,
+      "predicted_return": 0.0014573285540466381,
+      "predicted_close": 124.6795438608459,
+      "train_rows": 30,
+      "latest_training_target": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "ticker": "3690.HK",
+      "date": "2026-12-28",
+      "cutoff": "2026-12-28T08:00:00+00:00",
+      "target_cutoff": "2026-12-29T08:00:00+00:00",
+      "close": 118.40285611779098,
+      "target": -0.001384656101105497,
+      "target_close": 118.23890888067916,
+      "predicted_return": 0.005651499418910529,
+      "predicted_close": 119.07200979033802,
+      "train_rows": 30,
+      "latest_training_target": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "ticker": "9988.HK",
+      "date": "2026-12-28",
+      "cutoff": "2026-12-28T08:00:00+00:00",
+      "target_cutoff": "2026-12-29T08:00:00+00:00",
+      "close": 129.4124761041896,
+      "target": 0.005859937202064236,
+      "target_close": 130.1708250873238,
+      "predicted_return": -0.009843756723669614,
+      "predicted_close": 128.13857117241224,
+      "train_rows": 30,
+      "latest_training_target": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "ticker": "000660.KS",
+      "date": "2026-12-29",
+      "cutoff": "2026-12-29T06:30:00+00:00",
+      "target_cutoff": "2026-12-30T06:30:00+00:00",
+      "close": 52784.30816699032,
+      "target": -0.01299542679800858,
+      "target_close": 52098.35355412267,
+      "predicted_return": -0.01089543638007982,
+      "predicted_close": 52209.20009549035,
+      "train_rows": 40,
+      "latest_training_target": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "ticker": "005380.KS",
+      "date": "2026-12-29",
+      "cutoff": "2026-12-29T06:30:00+00:00",
+      "target_cutoff": "2026-12-30T06:30:00+00:00",
+      "close": 68898.32790129862,
+      "target": -0.0008252776710905296,
+      "target_close": 68841.4676497062,
+      "predicted_return": -0.020040923210345295,
+      "predicted_close": 67517.54180250749,
+      "train_rows": 40,
+      "latest_training_target": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "ticker": "005930.KS",
+      "date": "2026-12-29",
+      "cutoff": "2026-12-29T06:30:00+00:00",
+      "target_cutoff": "2026-12-30T06:30:00+00:00",
+      "close": 34976.72614530402,
+      "target": 0.002712152936429346,
+      "target_close": 35071.58837582569,
+      "predicted_return": -0.0048301535902099514,
+      "predicted_close": 34807.78318593949,
+      "train_rows": 40,
+      "latest_training_target": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "ticker": "035420.KS",
+      "date": "2026-12-29",
+      "cutoff": "2026-12-29T06:30:00+00:00",
+      "target_cutoff": "2026-12-30T06:30:00+00:00",
+      "close": 75784.53796652905,
+      "target": 0.0232147583491924,
+      "target_close": 77543.85770202722,
+      "predicted_return": -0.0015721525729302788,
+      "predicted_close": 75665.39311017664,
+      "train_rows": 40,
+      "latest_training_target": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "ticker": "035720.KS",
+      "date": "2026-12-29",
+      "cutoff": "2026-12-29T06:30:00+00:00",
+      "target_cutoff": "2026-12-30T06:30:00+00:00",
+      "close": 87394.95326486824,
+      "target": -0.01450264050056993,
+      "target_close": 86127.49567610375,
+      "predicted_return": -0.0045364153079376175,
+      "predicted_close": 86998.493461041,
+      "train_rows": 40,
+      "latest_training_target": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "ticker": "0700.HK",
+      "date": "2026-12-29",
+      "cutoff": "2026-12-29T08:00:00+00:00",
+      "target_cutoff": "2026-12-30T08:00:00+00:00",
+      "close": 110.9369733771413,
+      "target": 0.016406917033988444,
+      "target_close": 112.75710709534184,
+      "predicted_return": 0.0012918605399192108,
+      "predicted_close": 111.0802884754653,
+      "train_rows": 40,
+      "latest_training_target": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "ticker": "1211.HK",
+      "date": "2026-12-29",
+      "cutoff": "2026-12-29T08:00:00+00:00",
+      "target_cutoff": "2026-12-30T08:00:00+00:00",
+      "close": 149.79906062470596,
+      "target": 0.009818247714795891,
+      "target_close": 151.26982490936305,
+      "predicted_return": -0.0005903782658349241,
+      "predicted_close": 149.71062251507064,
+      "train_rows": 40,
+      "latest_training_target": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "ticker": "1810.HK",
+      "date": "2026-12-29",
+      "cutoff": "2026-12-29T08:00:00+00:00",
+      "target_cutoff": "2026-12-30T08:00:00+00:00",
+      "close": 125.23548701689751,
+      "target": -0.0028669695767050696,
+      "target_close": 124.87644068569622,
+      "predicted_return": -0.004181963038508129,
+      "predicted_close": 124.71175683908328,
+      "train_rows": 40,
+      "latest_training_target": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "ticker": "3690.HK",
+      "date": "2026-12-29",
+      "cutoff": "2026-12-29T08:00:00+00:00",
+      "target_cutoff": "2026-12-30T08:00:00+00:00",
+      "close": 118.23890888067916,
+      "target": 0.024060647087964737,
+      "target_close": 121.0838135393232,
+      "predicted_return": -0.006253191291955193,
+      "predicted_close": 117.49953836529622,
+      "train_rows": 40,
+      "latest_training_target": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "ticker": "9988.HK",
+      "date": "2026-12-29",
+      "cutoff": "2026-12-29T08:00:00+00:00",
+      "target_cutoff": "2026-12-30T08:00:00+00:00",
+      "close": 130.1708250873238,
+      "target": -0.005504431346883609,
+      "target_close": 129.45430871726344,
+      "predicted_return": -0.006563776296942901,
+      "predicted_close": 129.31641291106212,
+      "train_rows": 40,
+      "latest_training_target": "2026-12-28T08:00:00+00:00"
+    }
+  ],
+  "backtest_kind": "Sentiment + price (covered subset)"
+}

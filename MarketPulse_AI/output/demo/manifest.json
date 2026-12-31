@@ -1,0 +1,15 @@
+{
+  "mode": "demo",
+  "asof": "2026-12-30T18:00:00+00:00",
+  "actors": [
+    "apify/google-search-scraper",
+    "apify/web-scraper"
+  ],
+  "sentiment_model": "fixture labels",
+  "assets": 10,
+  "forecast_count": 10,
+  "social_rows": 560,
+  "news_rows": 80,
+  "full_two_source_coverage": 10,
+  "sentiment_validation_available": true
+}
